@@ -2,8 +2,8 @@
 
 A full-stack **MERN** web application where administrators manage products, categories, inventory, orders and users, and customers register, verify their email, browse products, use a shopping cart, place orders and track them. Every key event sends an email through **Nodemailer (SMTP)**.
 
-- **Live app:** `https://<your-frontend>.vercel.app`  ← replace after deploying
-- **API:** `https://<your-backend>.vercel.app/api/health`  ← replace after deploying
+- **Live app:** https://smart-inventory-store.vercel.app
+- **API:** https://smart-inventory-api-drab.vercel.app/api/health
 
 ---
 
@@ -103,14 +103,14 @@ smart-inventory/
 ## Running Locally
 
 ### Prerequisites
-- Node.js 18 or newer
+- Node.js 20 or newer
 - A free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster
 - An SMTP account (see **SMTP setup** below)
 - A free [Cloudinary](https://cloudinary.com) account (optional locally; without it, images are stored inline for testing only)
 
 ### 1. Clone
 ```bash
-git clone https://github.com/<your-username>/smart-inventory.git
+git clone https://github.com/Hammadh420/smart-inventory.git
 cd smart-inventory
 ```
 
@@ -201,12 +201,9 @@ The backend and frontend are deployed as **two separate Vercel projects** from t
 
 ## Test Credentials
 
-| Panel | Email | Password |
-|---|---|---|
-| Admin | `admin@example.com` | `Admin@123` |
-| User | `user@example.com` | `User@123` |
+Admin and customer logins for the live app are provided with the project submission.
 
-*(Change these to the values you set in `.env` before running the seed.)*
+For a local copy, `npm run seed` creates both accounts from the `ADMIN_*` and `DEMO_USER_*` values in `backend/.env`.
 
 ---
 
@@ -275,4 +272,4 @@ Base URL: `/api`. 🔒 = requires `Authorization: Bearer <token>`. 👑 = admin 
 ---
 
 ## Author
-**Your Name**: [GitHub](https://github.com/<your-username>)
+[Hammadh420](https://github.com/Hammadh420)
